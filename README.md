@@ -1,0 +1,1 @@
+# strongpoint-automation-beta
